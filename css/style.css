@@ -53,9 +53,23 @@ body::-webkit-scrollbar {
     position: absolute;
     width: 120%;
     min-height: 200px;
-    z-index: 0;
+    z-index: 1;
     transform: rotate(30deg);
     background: linear-gradient(to right , var(--backgroundHeroT), var(--backgroundHero));
+    opacity: 0.5;
+}
+
+.numeroCamisaHero{
+    font-family: "Teko", sans-serif;
+    color: rgb(255, 255, 255, 0.05);
+    z-index: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: clamp(30rem, 30rem + 10vw, 60rem);
+    line-height: 0.85;
+    font-weight: 700;
 }
 
 .h1Title {
