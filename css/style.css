@@ -1,99 +1,136 @@
-:root {
-    /*Backgrounds */
-    --backgroundHero: #0A0C09;
-    --backgroundHeroSegundary: #1B1F1A;
+/* Config */
 
-    /* Sombras */
-    --shadowText: #d80d0d;
-    --shadowImg: #2D3F0E;
+:root {
+  /*Backgrounds */
+  --backgroundHero: #0a0c09;
+  --backgroundHeroSegundary: #1b1f1a;
+  --backgroundHeroT: #6B822A;
+  --backgroundMainPrimary: #91947C;
+
+  /* Sombras */
+  --shadowText: #d80d0d;
+  --shadowImg: #2d3f0e;
 }
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-body{
-    font-family: "Inter", sans-serif;
-    min-height: 100vh;
+body {
+  font-family: "Inter", sans-serif;
+  min-height: 100vh;
+  min-width: 100%;
 }
 
-body::-webkit-scrollbar{
-    display: none;
+body::-webkit-scrollbar {
+  display: none;
 }
+
+/* Hero */
 
 .headerHero {
-    position: relative;
-    background: linear-gradient(135deg, var(--backgroundHeroSegundary), var(--backgroundHero));
-    padding: 2rem;
-    height: 100vh;
-    color: #fff;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
+  position: relative;
+  background: 
+  linear-gradient(
+    135deg,
+    var(--backgroundHeroSegundary),
+    var(--backgroundHero)
+  );
+  padding: 2rem;
+  height: 100vh;
+  color: #fff;
+  min-width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.linhaGradienteHero{
+    position: absolute;
+    width: 120%;
+    min-height: 200px;
+    z-index: 0;
+    transform: rotate(30deg);
+    background: linear-gradient(to right , var(--backgroundHeroT), var(--backgroundHero));
 }
 
 .h1Title {
-    display: flex;
-    flex-direction: column;
-    min-width: 55%;
-    font-size: 7rem;
-    text-shadow: 1px 4px 4px var(--shadowText);
-    pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  width: clamp(300px, 55%, 900px);
+  font-size: clamp(4rem, 1.5rem + 5vw, 8rem);
+  text-shadow: -2px 4px 4px var(--shadowText);
+  pointer-events: none;
+  z-index: 9;
 }
 
 .titleDegrau {
-    align-self: flex-end;
+  align-self: flex-end;
 }
 
 .boxImgHero {
-    z-index: 999;
-    position: absolute;
-    min-width: 30%;
-    height: 75vh;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+  z-index: 999;
+  position: absolute;
+  min-width: 30%;
+  height: clamp(500px, 75vh, 800px);
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
 }
 
 .imgHero {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    filter: drop-shadow(0 6px 2px var(--shadowImg));
-    transition: 0.3s linear;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  filter: drop-shadow(10px 6px 4px var(--shadowImg));
+  transition: 0.3s linear;
 }
 
 .imgHero:hover {
-    transform: translateY(10px);
+  transform: translateY(10px);
 }
 
-.scrollHero{
-    position: absolute;
-    bottom: 2px;
-    display: flex;
-    flex-direction: column;
-    justify-self: flex-end;
+.scrollHero {
+  position: absolute;
+  bottom: 5px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s ease-in-out;
 }
 
-.scrollHero button{
-    background: none;
-    border: none;
-    color: white;
-    font-size: 1.3rem;
+.btnScrollHero {
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.3rem;
 }
 
-.scrollHero button:hover{
-    animation: scrollFlutuante 1s alternate infinite linear;
+.btnScrollHero:hover {
+  animation: scrollFlutuante 1s alternate infinite linear;
 }
 
 @keyframes scrollFlutuante {
-    0% {
-        transform: translateY(2px);
-    } 100% {
-        transform: translateY(-2px);
-    }
+  0% {
+    transform: translateY(2px);
+  }
+  100% {
+    transform: translateY(-2px);
+  }
+}
+
+/* Main */
+.mainCont{
+    background: var(--backgroundMainPrimary);
+    min-height: 100vh;
+}
+
+/* Utilitarios */
+.hidden {
+    opacity: 0;
+    pointer-events: none;
 }
