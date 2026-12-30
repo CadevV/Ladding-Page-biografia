@@ -9,20 +9,12 @@
 
 ### Imagens dos projetos antigos
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="assents/images/readme/flaco_v1_inicio.png" alt="1 versão do projeto" width="350" />
-      <br />
-      <sub>1 versão do projeto</sub>
-    </td>
-    <td align="center">
-      <img src="assents/images/readme/flaco_v2_inicio.png" alt="2 versão do projeto" width="350" />
-      <br />
-      <sub>2 versão do projeto</sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assents/images/readme/flaco_v1_inicio.png" alt="1 versão do projeto" width="48%" />
+  <img src="assents/images/readme/flaco_v2_inicio.png" alt="2 versão do projeto" width="48%" />
+</p>
+
+<p>Duas Versões do projeto antigas</p>
 
 ## Site
 ## Hero
@@ -31,30 +23,33 @@
 
 ## Main
 
--Conteudo Principal da pagina
+- Conteudo Principal da pagina
 
 ### Origem
 
--Essa Sessão conta sobre a origem do jogador
+- Essa Sessão conta sobre a origem do jogador
 
 <img src="assents/images/readme/origem.png" alt="Origem" width="600" />
 
 ### Tragetoria
 
--Tragetoria do jogador e os times que ele chegou
+- Tragetoria do jogador e os times que ele chegou
 
 <img src="assents/images/readme/tragetoria.png" alt="Tragetoria" width="600" />
 
--Exemplo da sessão retratil
+- Exemplo da sessão retratil
 
 <img src="assents/images/readme/exemplo.png" alt="Tragetoria Exemplo" width="600" />
 
 ### Estatisticas
 
--Estatisticas do jogador que é alimentadada por uma api externa e com um fallback caso erros
+- Estatisticas do jogador que é alimentadada por uma api externa e com um fallback caso erros
 
 <img src="assents/images/readme/estatisticas.png" alt="Estatisticas" width="600" />
 
-## Créditos
+### Créditos
 
-Estatísticas fornecidas pela API da [AlmanacStats](https://almanacstats.com/).
+- Estatísticas fornecidas pela API da [AlmanacStats](https://almanacstats.com/).
+
+### Desenvolvimento
+- Desenvolvido por CadevV
