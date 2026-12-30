@@ -48,3 +48,24 @@ export function montarAcontecimentos(box) {
     box.appendChild(newAcotecimento);
   }
 }
+
+export function focarTime(e, geral) {
+  const time = e.currentTarget;
+
+  for (const i of geral) {
+    if (i === time) continue;
+    i.classList.add("fecharTime");
+    i.classList.remove("abrirTime");
+  }
+
+  if (!time.classList.contains("abrirTime")) {
+    time.classList.add("abrirTime");
+    time.classList.remove("fecharTime");
+    return;
+  }
+  time.classList.remove("abrirTime");
+  for (const i of geral) {
+    if (i === time) continue;
+    i.classList.remove("fecharTime");
+  }
+}
