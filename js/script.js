@@ -1,5 +1,8 @@
+import { montarAcontecimentos } from "./ui.js";
+
 const btnScrollHero = document.querySelector(".btnScrollHero");
 const scrollHero = document.querySelector(".scrollHero")
+const boxAcontecimentos = document.querySelector(".acontecimetoPassado")
 
 function descerTela() {
   window.scrollBy({
@@ -19,4 +22,5 @@ function verificarAltura(){
 window.addEventListener("scroll", verificarAltura)
 btnScrollHero.addEventListener("click", descerTela);
 
+montarAcontecimentos(boxAcontecimentos)
 verificarAltura()
