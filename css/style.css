@@ -153,7 +153,7 @@ body::-webkit-scrollbar {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 25px;
 }
 
 .sect {
@@ -280,7 +280,6 @@ body::-webkit-scrollbar {
 
 .fecharTime {
   flex: 0;
-  height: 75vh;
 }
 
 .fecharTime h3 {
@@ -332,6 +331,43 @@ body::-webkit-scrollbar {
   width: 35%;
 }
 
+/* Estatisticas */
+.sectEstatisticas{
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  gap: 15px;
+  min-height: 0;
+}
+
+.numerosCarreira{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.boxCarreiraNumero{
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  justify-content: center;
+  align-items: center;
+  min-width: 30%;
+  min-height: 20vh;
+  border-bottom: 1px solid;
+  padding: 10px;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.boxCarreiraNumero span{
+  font-family: "Teko", sans-serif;
+  font-weight: 900;
+  line-height: 0.9;
+  font-size: 7rem;
+}
+
 /* Footer */
 footer {
   width: 100%;
@@ -371,5 +407,15 @@ footer {
 
   .boxTime {
     width: 100%;
+    min-height: 80vh;
+  }
+
+  .fecharTime {
+    min-height: 0;
+  }
+
+  .numerosCarreira{
+    flex-direction: column;
+    gap: 10px;
   }
 }

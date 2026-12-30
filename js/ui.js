@@ -1,3 +1,5 @@
+import { obterDadosCarreira } from "./api.js";
+
 const acontecimentos = [
   {
     data: { ano: 2000, data: "06 de dezembro" },
@@ -67,5 +69,37 @@ export function focarTime(e, geral) {
   for (const i of geral) {
     if (i === time) continue;
     i.classList.remove("fecharTime");
+  }
+}
+
+export async function colocarEstatisticas(box) {
+  const result = await obterDadosCarreira();
+
+  let estatisticas;
+  if (!result) {
+    estatisticas = [
+      { nome: "partidas", valor: 330 },
+      { nome: "Gols", valor: 84 },
+      { nome: "Assistencias", valor: 26 },
+    ];
+  } else {
+    const { apps, goals, assists } = result.data.career;
+    estatisticas = [
+      { nome: "partidas", valor: apps },
+      { nome: "Gols", valor: goals },
+      { nome: "Assistencias", valor: assists },
+    ];
+  }
+
+  for (const i of estatisticas) {
+    const boxEsta = document.createElement("div");
+    boxEsta.classList.add("boxCarreiraNumero");
+
+    boxEsta.innerHTML = `
+    <span>${i.valor}</span>
+    <p>${i.nome}</p>
+  `;
+
+    box.appendChild(boxEsta);
   }
 }
